@@ -63,3 +63,8 @@ PhysioNet/CinC 2017 단일 유도 ECG 데이터로 SMoLK Small 모델을 실행�
 ## 공개 저장소
 
 https://github.com/kang-min/iot-project2-smolk-portfolio
+
+
+## 실행 환경 세부 버전
+
+실행 기록 기준: Python 3.13.16, PyTorch 2.14.1+cu130, CUDA 13.0, Tesla T4, NumPy 2.4.6, SciPy 1.16.3, scikit-learn 1.6.1입니다. 기록 단위 fold 생성에는 노트북이 scikit-learn 1.9.1을 별도 설치해 사용합니다. Colab의 라이브러리 버전은 변경될 수 있으므로 실행 출력도 함께 확인하세요.
