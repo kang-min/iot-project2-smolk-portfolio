@@ -52,3 +52,14 @@ PhysioNet/CinC 2017 단일 유도 ECG 데이터로 SMoLK Small 모델을 실행�
 - 원저자 SMoLK 코드: [SullyChen/SMoLK](https://github.com/SullyChen/SMoLK), 노트북에서 고정한 commit `4aa63d72d5fedb80bd5ba6a905dcc75f1cafd12`
 - 데이터: [PhysioNet/Computing in Cardiology Challenge 2017](https://physionet.org/content/challenge-2017/1.0.0/)
 - 이번 프로젝트는 원저자 저장소와 별개의 수업 재현·확장 실험입니다. 원저자 코드·논문·데이터의 라이선스와 인용 조건을 확인하고 사용하세요.
+
+
+## 수행 내역
+
+- **직접 구동:** Google Colab Tesla T4에서 SMoLK Small을 512 epoch·10-fold로 실행하고, 구간 단위와 기록 단위 결과를 집계했습니다.
+- **수정:** 데이터 파일 읽기 순서를 고정하고 원본 기록 ID를 추적하도록 연결했습니다. fold 결과 저장·재개와 원저자 유틸리티의 commit/SHA-256 확인도 추가했습니다.
+- **확장:** `StratifiedGroupKFold` 기반 기록 단위 10-fold 평가를 추가해 구간 단위 결과와 비교했습니다. 비교 표와 fold별 결과, 혼동행렬·ROC 그래프를 생성합니다.
+
+## 공개 저장소
+
+https://github.com/kang-min/iot-project2-smolk-portfolio
